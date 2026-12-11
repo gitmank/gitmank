@@ -8,7 +8,7 @@
 
 ## My progress so far
 + ```MERN STACK``` -> ```100%```  
-> I can confidently build anything in React + Node
+> I can confidently build anything
 + ```AWS + GCP``` -> ```80%```
 > I've deployed and maintained services in production
 + ```GEN AI``` -> ```80%```
