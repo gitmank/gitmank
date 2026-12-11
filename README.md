@@ -11,9 +11,9 @@
 > I can confidently build anything in React + Node
 + ```AWS + GCP``` -> ```80%```
 > I've deployed and maintained services in production
-+ ```GEN AI``` -> ```50%```
++ ```GEN AI``` -> ```80%```
 > Worked with - MCP, RAG and evals\
-> Need to focus on - core ML, A2A, Fine-tuning
+> Would love to explore - core ML, Fine-tuning
 
 ## Some side projects
 + [devscene passes](https://devscene.vercel.app) - popular ticketing system at my uni
